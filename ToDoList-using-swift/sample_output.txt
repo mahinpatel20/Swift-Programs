@@ -1,0 +1,58 @@
+SwiftTask - Sample Output
+
+===== SwiftTask =====
+1. Add Task
+2. View Tasks
+3. Complete Task
+4. Delete Task
+5. Exit
+
+Choose an option: 1
+Enter task title: Learn Swift arrays
+Task added successfully! ✅
+
+===== SwiftTask =====
+1. Add Task
+2. View Tasks
+3. Complete Task
+4. Delete Task
+5. Exit
+
+Choose an option: 1
+Enter task title: Build my first Swift project
+Task added successfully! ✅
+
+===== SwiftTask =====
+1. Add Task
+2. View Tasks
+3. Complete Task
+4. Delete Task
+5. Exit
+
+Choose an option: 2
+
+--- Your Tasks ---
+1. ⬜ Learn Swift arrays
+2. ⬜ Build my first Swift project
+
+Choose an option: 3
+Enter task ID to complete: 1
+Task completed! 🎉
+
+Choose an option: 2
+
+--- Your Tasks ---
+1. ✅ Learn Swift arrays
+2. ⬜ Build my first Swift project
+
+Choose an option: 4
+Enter task ID to delete: 2
+Deleted: Build my first Swift project 🗑️
+
+Choose an option: 2
+
+--- Your Tasks ---
+1. ✅ Learn Swift arrays
+
+Choose an option: 5
+Thanks for using SwiftTask! 👋
