@@ -1,0 +1,51 @@
+Swift Expense Tracker - Sample Output
+
+===== Swift Expense Tracker =====
+1. Add Expense
+2. View Expenses
+3. Show Total Expense
+4. Show Category Summary
+5. Delete Expense
+6. Exit
+
+Choose an option: 1
+Enter expense title: College Books
+Enter amount: 850
+Enter category: Education
+Expense added successfully! ✅
+
+Choose an option: 1
+Enter expense title: Lunch
+Enter amount: 150
+Enter category: Food
+Expense added successfully! ✅
+
+Choose an option: 1
+Enter expense title: Bus Pass
+Enter amount: 500
+Enter category: Travel
+Expense added successfully! ✅
+
+Choose an option: 2
+
+--- All Expenses ---
+1. College Books - ₹850.00 [Education]
+2. Lunch - ₹150.00 [Food]
+3. Bus Pass - ₹500.00 [Travel]
+
+Choose an option: 3
+Total Expense: ₹1500.00
+
+Choose an option: 4
+
+--- Category Summary ---
+Education: ₹850.00
+Food: ₹150.00
+Travel: ₹500.00
+
+Choose an option: 5
+Enter expense ID to delete: 2
+Deleted: Lunch 🗑️
+
+Choose an option: 6
+Thanks for using Swift Expense Tracker! 👋
