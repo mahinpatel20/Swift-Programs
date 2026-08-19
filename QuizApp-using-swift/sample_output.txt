@@ -1,0 +1,54 @@
+QuizApp - Sample Output
+
+================================
+   CYBERSECURITY QUIZ APP 🔐
+================================
+Answer using 1, 2, 3, or 4.
+
+Question 1: What does CIA stand for in cybersecurity?
+1. Confidentiality, Integrity, Availability
+2. Computer, Internet, Access
+3. Control, Information, Authentication
+4. Cybersecurity, Internet, Applications
+Your answer: 1
+Correct! ✅
+
+Question 2: What is phishing?
+1. A type of firewall
+2. A social engineering attack used to steal information
+3. A method of encrypting files
+4. A programming language
+Your answer: 2
+Correct! ✅
+
+Question 3: Which password is the strongest?
+1. password123
+2. mahin2007
+3. 12345678
+4. T9!qL#7vP@2x
+Your answer: 4
+Correct! ✅
+
+Question 4: What does MFA provide?
+1. Multiple layers of authentication
+2. Faster internet
+3. Automatic file deletion
+4. A stronger Wi-Fi signal
+Your answer: 1
+Correct! ✅
+
+Question 5: Which attack tries many passwords automatically?
+1. Brute-force attack
+2. Phishing
+3. Shoulder surfing
+4. DDoS
+Your answer: 1
+Correct! ✅
+
+================================
+           RESULT
+================================
+Score: 5/8
+Percentage: 62.5%
+Good start! Keep learning. 🔐
+================================
